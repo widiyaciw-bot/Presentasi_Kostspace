@@ -1,6 +1,7 @@
 let currentSlide = 1;
 const slides = document.querySelectorAll('.slide');
 const totalSlides = slides.length;
+const fullscreenBtn = document.getElementById('fullscreen-btn');
 
 document.getElementById('total-slides').textContent = totalSlides;
 
@@ -48,6 +49,30 @@ function goToSlide(slideNum) {
     currentSlide = slideNum;
     updateSlideView();
 }
+
+function toggleFullscreen() {
+    const target = document.documentElement;
+    if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+        if (target.requestFullscreen) {
+            target.requestFullscreen().catch(() => {});
+        } else if (target.webkitRequestFullscreen) {
+            target.webkitRequestFullscreen();
+        }
+    } else if (document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+    } else if (document.webkitExitFullscreen) {
+        document.webkitExitFullscreen();
+    }
+}
+
+function syncFullscreenButton() {
+    if (!fullscreenBtn) return;
+    const isFull = Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+    fullscreenBtn.textContent = isFull ? '🗗 Keluar Penuh' : '🖥️ Layar Penuh';
+}
+
+document.addEventListener('fullscreenchange', syncFullscreenButton);
+document.addEventListener('webkitfullscreenchange', syncFullscreenButton);
 
 // Navigasi Keyboard (Tombol Panah Kanan/Kiri)
 document.addEventListener('keydown', (e) => {

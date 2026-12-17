@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Presentasi KostSpace - Widiya (25010036)</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts: Fredoka & Poppins untuk kesan feminin, keren, dan lucu -->
+    <!-- Google Fonts: Fredoka & Poppins -->
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -16,7 +16,10 @@
         <!-- HEADER / NAVBAR SLIDE -->
         <header class="slide-header">
             <div class="brand">✨ KostSpace Presentation</div>
-            <div class="slide-counter">Slide <span id="current-slide-num">1</span> dari <span id="total-slides">14</span></div>
+            <div class="header-actions">
+                <button type="button" id="fullscreen-btn" class="btn-control" onclick="toggleFullscreen()">🖥️ Layar Penuh</button>
+                <div class="slide-counter">Slide <span id="current-slide-num">1</span> dari <span id="total-slides">17</span></div>
+            </div>
         </header>
 
         <!-- SLIDES WRAPPER -->
@@ -26,8 +29,8 @@
             <section class="slide active" data-slide="1">
                 <div class="cover-content">
                     <span class="badge-cute">🌸 Pemrograman Web</span>
-                    <h1>Sewa & Oper Kost Mahasiswa</h1>
-                    <h2>Platform Digital Solusi Hunian Mahasiswa</h2>
+                    <h1>Sewa &amp; Oper Kost Mahasiswa</h1>
+                    <h2>KostSpace — Platform Digital Solusi Hunian Mahasiswa</h2>
                     <div class="author-card">
                         <p><strong>Nama:</strong> Widiya</p>
                         <p><strong>NPM:</strong> 25010036</p>
@@ -50,12 +53,12 @@
                     <div class="card-item">
                         <span class="emoji">💸</span>
                         <h3>Kerugian Oper Kost</h3>
-                        <p>Mahasiswa yang pindah sebelum masa sewa habis rugi karena uang muka hangus & susah mengalihkan sisa masa sewa.</p>
+                        <p>Mahasiswa yang pindah sebelum masa sewa habis rugi karena uang muka tidak bisa di-refund &amp; susah mengalihkan sisa sewa.</p>
                     </div>
                     <div class="card-item">
                         <span class="emoji">⏳</span>
                         <h3>Sewa Jangka Pendek</h3>
-                        <p>Banyak mahasiswa membutuhkan hunian fleksibel untuk jangka waktu pendek (semesteran/bulanan).</p>
+                        <p>Banyak mahasiswa membutuhkan hunian fleksibel untuk jangka waktu pendek (bulanan / semesteran).</p>
                     </div>
                     <div class="card-item">
                         <span class="emoji">🔒</span>
@@ -65,13 +68,13 @@
                 </div>
             </section>
 
-            <!-- SLIDE 3: ROLE AKSES & MATRIKS FITUR -->
+            <!-- SLIDE 3: ROLE AKSES & MATRIKS FITUR (RANCANGAN AWAL) -->
             <section class="slide" data-slide="3">
-                <h2>👩‍💻 Role Akses & Fitur Sistem</h2>
+                <h2>👩‍💻 Role Akses &amp; Matriks Fitur (Rancangan Awal)</h2>
                 <div class="role-grid">
                     <div class="role-box">
                         <h3>1. Pengunjung</h3>
-                        <p>Belum login. Bisa melihat katalog & detail kost serta registrasi/login.</p>
+                        <p>Belum login. Bisa melihat katalog &amp; detail kost serta registrasi/login.</p>
                     </div>
                     <div class="role-box">
                         <h3>2. Pengguna (Mahasiswa)</h3>
@@ -90,12 +93,12 @@
                             <th>Pengguna</th>
                             <th>Pemilik</th>
                         </tr>
-                        <tr><td>Lihat Katalog & Detail Kost</td><td>✔️</td><td>✔️</td><td>✔️</td></tr>
-                        <tr><td>Registrasi & Login</td><td>✔️</td><td>✔️</td><td>✔️</td></tr>
+                        <tr><td>Lihat Katalog &amp; Detail Kost</td><td>✔️</td><td>✔️</td><td>✔️</td></tr>
+                        <tr><td>Registrasi &amp; Login</td><td>✔️</td><td>✔️</td><td>✔️</td></tr>
                         <tr><td>Kelola Profil</td><td>❌</td><td>✔️</td><td>✔️</td></tr>
                         <tr><td>Ajukan Sewa Kost</td><td>❌</td><td>✔️</td><td>❌</td></tr>
                         <tr><td>Kelola Pengajuan Sewa</td><td>❌</td><td>❌</td><td>✔️</td></tr>
-                        <tr><td>Posting & Kelola Oper Kost</td><td>❌</td><td>✔️</td><td>❌</td></tr>
+                        <tr><td>Posting &amp; Kelola Oper Kost</td><td>❌</td><td>✔️</td><td>❌</td></tr>
                         <tr><td>Kelola Data Kost</td><td>❌</td><td>❌</td><td>✔️</td></tr>
                     </table>
                 </div>
@@ -111,9 +114,9 @@
                         <span class="caption">Use Case Diagram Sistem</span>
                     </div>
                     <div class="showcase-desc">
-                        <h3>Aktor & Fungsionalitas:</h3>
+                        <h3>Aktor &amp; Fungsionalitas:</h3>
                         <ul>
-                            <li><strong>Pengunjung:</strong> Melihat katalog & detail kost, registrasi, dan login.</li>
+                            <li><strong>Pengunjung:</strong> Melihat katalog &amp; detail kost, registrasi, dan login.</li>
                             <li><strong>Pengguna:</strong> Mengelola profil, mengajukan sewa, serta posting dan kelola oper kost.</li>
                             <li><strong>Pemilik Kost:</strong> Mengelola data kost, pengajuan sewa, dan pengajuan oper kost.</li>
                         </ul>
@@ -128,7 +131,7 @@
                 <div class="showcase-container">
                     <div class="screenshot-box">
                         <img src="Activity.drawio.png" alt="Activity Diagram Pengguna">
-                        <span class="caption">Activity Diagram - Pengguna & Pengunjung</span>
+                        <span class="caption">Activity Diagram - Pengguna &amp; Pengunjung</span>
                     </div>
                     <div class="showcase-desc">
                         <h3>Alur Proses Pengguna:</h3>
@@ -168,7 +171,7 @@
                 <div class="showcase-container">
                     <div class="screenshot-box">
                         <img src="pemograman web-Sequence Diagram  - Ajukan sewa & Persetujuan.drawio.png" alt="Sequence Sewa">
-                        <span class="caption">Sequence Diagram - Pengajuan Sewa & Persetujuan</span>
+                        <span class="caption">Sequence Diagram - Pengajuan Sewa &amp; Persetujuan</span>
                     </div>
                     <div class="showcase-desc">
                         <h3>Alur Interaksi Sewa:</h3>
@@ -188,7 +191,7 @@
                 <div class="showcase-container">
                     <div class="screenshot-box">
                         <img src="pemograman web-Sequence Diagram – Oper Kost.drawio.png" alt="Sequence Oper">
-                        <span class="caption">Sequence Diagram - Oper Kost & Sisa Sewa</span>
+                        <span class="caption">Sequence Diagram - Oper Kost &amp; Sisa Sewa</span>
                     </div>
                     <div class="showcase-desc">
                         <h3>Alur Interaksi Oper Kost:</h3>
@@ -214,103 +217,183 @@
                         <h3>Entitas Utama:</h3>
                         <ul>
                             <li><strong>User:</strong> Menyimpan data akun, profil, dan role akses.</li>
-                            <li><strong>Kost & FotoKost:</strong> Mengelola informasi detail kamar dan galeri foto.</li>
-                            <li><strong>OperKost & Pengajuan Sewa:</strong> Mencatat transaksi dan status persetujuan.</li>
+                            <li><strong>Kost &amp; FotoKost:</strong> Mengelola informasi detail kamar dan galeri foto.</li>
+                            <li><strong>OperKost &amp; Pengajuan Sewa:</strong> Mencatat transaksi dan status persetujuan.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <!-- SLIDE 10: PENJELASAN ALUR KERJA SISTEM -->
+            <!-- SLIDE 10: ALUR KERJA SISTEM -->
             <section class="slide" data-slide="10">
-                <h2>⚙️ Penjelasan Alur Kerja Sistem (Workflow)</h2>
-                <p class="slide-subtitle">Bagaimana cara kerja aplikasi KostSpace secara keseluruhan</p>
+                <h2>⚙️ Alur Kerja Sistem (Workflow Terpadu)</h2>
+                <p class="slide-subtitle">Cara kerja aplikasi KostSpace versi terbaru dengan satu akun terpadu</p>
                 <div class="grid-cards" style="grid-template-columns: repeat(3, 1fr); text-align: left;">
                     <div class="card-item" style="padding: 15px;">
                         <span class="emoji">1️⃣</span>
-                        <h3 style="font-size: 0.9rem; color:#d8435d;">Eksplorasi Katalog</h3>
-                        <p style="font-size: 0.75rem;">Pengunjung bebas melihat daftar kost, fasilitas, dan detail harga secara transparan tanpa harus login terlebih dahulu.</p>
+                        <h3 style="font-size: 0.9rem;">Eksplorasi &amp; Filter</h3>
+                        <p style="font-size: 0.75rem;">Pengunjung bebas menjelajahi katalog, mencari lokasi/kampus, memfilter gender/fasilitas/harga, dan mengecek titik peta kost.</p>
                     </div>
                     <div class="card-item" style="padding: 15px;">
                         <span class="emoji">2️⃣</span>
-                        <h3 style="font-size: 0.9rem; color:#d8435d;">Transaksi & Interaksi</h3>
-                        <p style="font-size: 0.75rem;">Setelah login, mahasiswa dapat mengajukan sewa kamar, menyimpan favorit, berdiskusi via fitur chat, atau memposting oper kost.</p>
+                        <h3 style="font-size: 0.9rem;">Akun Terpadu &amp; Aksi</h3>
+                        <p style="font-size: 0.75rem;">Cukup satu akun KostSpace untuk mengajukan sewa, menyimpan favorit, pasang iklan kost baru, memposting oper kost, dan chat langsung.</p>
                     </div>
                     <div class="card-item" style="padding: 15px;">
                         <span class="emoji">3️⃣</span>
-                        <h3 style="font-size: 0.9rem; color:#d8435d;">Manajemen Pemilik</h3>
-                        <p style="font-size: 0.75rem;">Pemilik kost memantau daftar kamar, menerima atau menolak pengajuan masuk, serta memastikan keamanan identitas penyewa.</p>
+                        <h3 style="font-size: 0.9rem;">Dashboard &amp; Notifikasi</h3>
+                        <p style="font-size: 0.75rem;">Semua transaksi dipantau di satu dashboard (Postingan Saya, Pengajuan Masuk/Saya, Kost Tersimpan) lengkap dengan notifikasi real-time.</p>
                     </div>
                 </div>
             </section>
 
-            <!-- SLIDE 11: SCREENSHOT HALAMAN MASUK / LOGIN -->
+            <!-- SLIDE 11: PEMBARUAN PETA & NOTIFIKASI (13–16 DES 2026) -->
             <section class="slide" data-slide="11">
-                <h2>🔐 Tampilan Web: Halaman Masuk (Login)</h2>
-                <p class="slide-subtitle">Gerbang autentikasi awal bagi pengguna dan pemilik kost</p>
+                <h2>🗺️ Pembaruan Peta Lokasi &amp; Notifikasi</h2>
+                <p class="slide-subtitle">Fitur Leaflet / OpenStreetMap, Google Maps, dan lonceng notifikasi</p>
                 <div class="showcase-container">
                     <div class="screenshot-box">
-                        <img src="masuk.png" alt="Halaman Masuk">
-                        <span class="caption">Antarmuka Halaman Masuk / Login KostSpace</span>
+                        <div style="display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 6px; padding: 6px; align-items: center;">
+                            <img src="Screenshot 2026-12-16 210904.png" alt="Peta Lokasi Oper Kost" style="max-height: 240px; padding: 0;">
+                            <img src="Screenshot 2026-12-16 210957.png" alt="Dropdown Notifikasi" style="max-height: 240px; padding: 0;">
+                        </div>
+                        <span class="caption">Peta Lokasi Leaflet / Google Maps &amp; Dropdown Notifikasi</span>
                     </div>
                     <div class="showcase-desc">
-                        <h3>Alur & Fungsi Halaman Masuk:</h3>
+                        <h3>Detail Pembaruan:</h3>
                         <ul>
-                            <li>Berfungsi sebagai pintu gerbang utama sistem untuk memverifikasi hak akses pengguna.</li>
-                            <li>Input email dan password terhubung langsung dengan tabel <code>users</code> di database Supabase.</li>
-                            <li>Mengarahkan pengguna secara otomatis ke halaman yang tepat (Dashboard Pengguna atau Portal Pemilik) berdasarkan role akun mereka.</li>
+                            <li>Peta interaktif <strong>Leaflet / OpenStreetMap</strong> pada form Oper Kost &amp; Pasang Iklan (<em>Cari Titik</em>, <em>Gunakan Lokasi Saya</em>, <em>Cek di Google Maps</em>).</li>
+                            <li>Ikon <strong>Notifikasi</strong> di navbar menampilkan pengajuan masuk beserta tanggal dan tombol <em>Tandai semua dibaca</em>.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <!-- SLIDE 12: SCREENSHOT PORTAL PEMILIK KOST -->
+            <!-- SLIDE 12: FORM PASANG IKLAN & CHAT DISKUSI KOST -->
             <section class="slide" data-slide="12">
-                <h2>🔑 Tampilan Web: Portal Pemilik Kost</h2>
-                <p class="slide-subtitle">Dashboard manajemen khusus pemilik setelah berhasil masuk</p>
+                <h2>💬 Pasang Iklan &amp; Fitur Chat Diskusi Kost</h2>
+                <p class="slide-subtitle">Pendaftaran properti berkordinat peta dan ruang obrolan dua arah</p>
                 <div class="showcase-container">
                     <div class="screenshot-box">
-                        <img src="pemilik.png" alt="Portal Pemilik">
-                        <span class="caption">Dashboard Pengelolaan Data Kost & Pengajuan</span>
+                        <img src="Screenshot 2026-12-16 210715.png" alt="Pesan dan Diskusi Kost">
+                        <img src="Screenshot 2026-12-16 210926.png" alt="Pesan dan Diskusi Kost">
+                        <span class="caption">Halaman Pesan &amp; Diskusi Kost (Daftar Percakapan, Chat &amp; Pesan Cepat)</span>
                     </div>
                     <div class="showcase-desc">
-                        <h3>Alur & Fitur Portal Pemilik:</h3>
+                        <h3>Fitur Terbaru:</h3>
                         <ul>
-                            <li>Menampilkan menu manajemen properti seperti Data Kost, Pengajuan Sewa, dan Pesan.</li>
-                            <li>Memungkinkan pemilik menambah kamar baru, memperbarui informasi harga, atau menghapus data kost.</li>
-                            <li>Memantau status ketersediaan kamar secara real-time untuk merespons calon penyewa.</li>
+                            <li>Form <strong>Pasang Iklan Kost Baru</strong> memuat nama kost, tipe penghuni, harga/bulan, jumlah kamar tersedia, dan titik peta Leaflet.</li>
+                            <li><strong>Pesan &amp; Diskusi Kost</strong> dua arah lengkap dengan status centang/baca, tombol pesan cepat, hapus percakapan, serta opsi edit/hapus pesan.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <!-- SLIDE 13: SCREENSHOT DASHBOARD PENGGUNA -->
+            <!-- SLIDE 13: BUAT AKUN TERPADU & MASUK -->
             <section class="slide" data-slide="13">
-                <h2>💻 Tampilan Web: Dashboard Pengguna</h2>
-                <p class="slide-subtitle">Antarmuka utama mahasiswa setelah berhasil masuk ke sistem</p>
+                <h2>🔐 Tampilan Web: Buat Akun &amp; Masuk Terpadu</h2>
+                <p class="slide-subtitle">Satu akun KostSpace untuk mencari, menyewa, pasang iklan, dan oper kost</p>
                 <div class="showcase-container">
                     <div class="screenshot-box">
-                        <img src="pengguna.png" alt="Dashboard Pengguna">
-                        <span class="caption">Halaman Utama / Katalog Kost Mahasiswa</span>
+                        <img src="Screenshot 2026-12-16 211222.png" alt="Buat Akun KostSpace">
+                        <span class="caption">Form Buat Akun KostSpace Terpadu</span>
                     </div>
                     <div class="showcase-desc">
-                        <h3>Alur & Fitur Dashboard Pengguna:</h3>
+                        <h3>Alur Autentikasi Terbaru:</h3>
                         <ul>
-                            <li>Menyediakan sapaan personal bagi mahasiswa yang sedang aktif menjelajah web.</li>
-                            <li>Menu navigasi lengkap mencakup Beranda, Cari Kost, Oper Kost, Pesan, dan Profil.</li>
-                            <li>Memfasilitasi pencarian kost instan berdasarkan nama atau lokasi favorit.</li>
+                            <li>Menyatukan pendaftaran &amp; login tanpa memisahkan peran Pengguna dan Pemilik Kost.</li>
+                            <li>Form <strong>Buat Akun KostSpace</strong> meminta Nama Lengkap, Nomor WhatsApp/Telepon, Email, dan Password.</li>
+                            <li>Halaman <strong>Masuk</strong> mendukung login email/password serta tautan <em>Lupa kata sandi?</em>.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <!-- SLIDE 14: KESIMPULAN & LINK LIVE DEMO -->
+            <!-- SLIDE 14: HALAMAN MASUK & NOTIFIKASI -->
             <section class="slide" data-slide="14">
+                <h2>🔔 Tampilan Web: Halaman Masuk &amp; Notifikasi</h2>
+                <p class="slide-subtitle">Akses masuk sistem dan pemberitahuan pengajuan secara langsung</p>
+                <div class="showcase-container">
+                    <div class="screenshot-box">
+                        <img src="Screenshot 2026-12-16 211245.png" alt="Halaman Masuk KostSpace">
+                        <span class="caption">Halaman Masuk (Login) KostSpace</span>
+                    </div>
+                    <div class="showcase-desc">
+                        <h3>Navigasi &amp; Notifikasi:</h3>
+                        <ul>
+                            <li>Navbar atas menyediakan akses cepat ke <strong>Oper Kost</strong>, <strong>+ Pasang Iklan</strong>, <strong>Notifikasi</strong>, serta tombol <strong>Daftar</strong> dan <strong>Masuk</strong>.</li>
+                            <li>Tombol mengambang <strong>Pesan</strong> tersedia di pojok kanan bawah untuk komunikasi instan.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 15: BERANDA TEMA NAVY & MULTI-FILTER -->
+            <section class="slide" data-slide="15">
+                <h2>💻 Tampilan Web: Beranda &amp; Pencarian Multi-Filter</h2>
+                <p class="slide-subtitle">Tema navy gelap dengan filter lokasi/kampus, tipe hunian, gender, fasilitas &amp; harga</p>
+                <div class="showcase-container">
+                    <div class="screenshot-box">
+                        <img src="Screenshot 2026-12-16 210501.png" alt="Beranda KostSpace Tema Navy">
+                        <span class="caption">Halaman Beranda KostSpace (Tema Navy Gelap &amp; Multi-Filter)</span>
+                    </div>
+                    <div class="showcase-desc">
+                        <h3>Fitur Utama Beranda:</h3>
+                        <ul>
+                            <li>Bilah pencarian multi-filter: <em>Lokasi, Kampus atau Alamat</em>, <em>Tipe Hunian</em>, <em>Penghuni / Gender</em>, <em>Fasilitas Utama</em>, dan <em>Rentang Harga</em>.</li>
+                            <li>Bagian <strong>Rekomendasi Pilihan (Kost Terpopuler)</strong> dan filter gender penghuni di bawahnya.</li>
+                            <li>Didukung <strong>Supabase</strong>, <strong>GitHub</strong>, <strong>Vercel</strong>, serta asistensi AI (<strong>Gemini</strong> &amp; <strong>ChatGPT</strong>).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 16: HASIL PENGUJIAN & STATUS DEPLOYMENT -->
+            <section class="slide" data-slide="16">
+                <h2>🧪 Hasil Pengujian &amp; Status Deployment</h2>
+                <p class="slide-subtitle">Ringkasan pengujian fitur utama &amp; publikasi aplikasi KostSpace</p>
+                <div class="table-container" style="margin-bottom: 12px;">
+                    <table class="matrix-table">
+                        <tr>
+                            <th>Modul / Fitur</th>
+                            <th>Skenario Uji</th>
+                            <th>Status</th>
+                        </tr>
+                        <tr>
+                            <td>Akun Terpadu &amp; Profil</td>
+                            <td>Registrasi satu akun, login/logout, edit profil</td>
+                            <td>Berhasil</td>
+                        </tr>
+                        <tr>
+                            <td>Pencarian, Filter &amp; Peta</td>
+                            <td>Filter lokasi/kampus, tipe hunian, gender, harga &amp; titik peta</td>
+                            <td>Berhasil</td>
+                        </tr>
+                        <tr>
+                            <td>Sewa, Oper Kost &amp; Dashboard</td>
+                            <td>Ajukan/posting, setujui/tolak/batalkan, simpan favorit</td>
+                            <td>Berhasil</td>
+                        </tr>
+                        <tr>
+                            <td>Chat &amp; Notifikasi</td>
+                            <td>Kirim pesan cepat, edit/hapus pesan, tandai notifikasi dibaca</td>
+                            <td>Berhasil</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="role-box" style="margin-bottom: 0;">
+                    <h3>Status Publikasi (Live)</h3>
+                    <p>Kode dikelola melalui GitHub, terhubung ke database Supabase, dan di-deploy ke <strong>https://infokost-drab.vercel.app</strong>.</p>
+                </div>
+            </section>
+
+            <!-- SLIDE 17: KESIMPULAN & LINK LIVE DEMO -->
+            <section class="slide" data-slide="17">
                 <div class="cover-content">
                     <span class="badge-cute">🎉 Terima Kasih!</span>
-                    <h1>Kesimpulan & Demo Aplikasi</h1>
-                    <p style="margin: 15px 0; font-size: 0.95rem; color: #555; line-height: 1.5;">
-                        Aplikasi <strong>KostSpace</strong> dirancang secara komprehensif mulai dari pemodelan UML, penjelasan alur kerja sistem, hingga implementasi antarmuka web yang fungsional dan responsif.
+                    <h1>Kesimpulan &amp; Demo Aplikasi</h1>
+                    <p style="margin: 15px 0; font-size: 0.92rem; color: #555; line-height: 1.55;">
+                        <strong>KostSpace</strong> berkembang dari rancangan awal (UML &amp; wireframe) menjadi platform web lengkap dengan satu akun terpadu, tema navy gelap, pencarian multi-filter &amp; gender, peta lokasi <strong>Leaflet / Google Maps</strong>, notifikasi, dashboard pengelolaan, serta chat dua arah yang terintegrasi dengan <strong>Supabase</strong>, <strong>GitHub</strong>, dan <strong>Vercel</strong>.
                     </p>
                     <div style="margin-top: 20px;">
                         <a href="https://infokost-drab.vercel.app" target="_blank" class="btn-live-demo pulse" style="font-size: 1.05rem; padding: 12px 25px;">
